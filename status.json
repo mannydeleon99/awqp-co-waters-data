@@ -1,0 +1,51 @@
+{
+ "built": "2027-01-02T09:40:11Z",
+ "builtUnix": 1798882811,
+ "seconds": 176.9,
+ "bytes": 170922,
+ "downloaded": 2399543,
+ "requests": {
+  "dwr.state.co.us": 1,
+  "api.water.noaa.gov": 1,
+  "api.weather.gov": 1,
+  "api.waterdata.usgs.gov": 4,
+  "usdmdataservices.unl.edu": 10
+ },
+ "layers": {
+  "calls": {
+   "due": true,
+   "ok": true,
+   "rows": 43,
+   "seconds": 0.56,
+   "error": null
+  },
+  "flood": {
+   "due": true,
+   "ok": true,
+   "rows": 290,
+   "seconds": 5.25,
+   "error": null
+  },
+  "alerts": {
+   "due": true,
+   "ok": true,
+   "rows": 0,
+   "seconds": 0.21,
+   "error": null
+  },
+  "normals": {
+   "due": true,
+   "ok": true,
+   "rows": 2234,
+   "seconds": 160.7,
+   "error": null
+  },
+  "drought": {
+   "due": true,
+   "ok": true,
+   "rows": 401,
+   "seconds": 10.19,
+   "error": null
+  }
+ }
+}
